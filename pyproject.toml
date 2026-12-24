@@ -1,0 +1,23 @@
+[project]
+name = "robotic-form-extraction"
+version = "1.0.0"
+description = "Robo de extracao, validacao e exportacao de campos de documentos estruturados (RPA)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+form-extract = "form_extraction.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
